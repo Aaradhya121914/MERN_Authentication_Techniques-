@@ -1,0 +1,7 @@
+we will use this Express to create our app then we will use course that that will allow us to connect the back endend with front end then we will use the EnV that will help us to store the involment variables in the back end here we are using node modon that will help us to restart the back end whenever
+we will make any changes in the code file and here we have this Json web token using this we will create the token for authentication after that we have this that will help us to connect with the DV database and then we are using bcrypt JS using this we will encrypt the password and Save in the database then we have the node mailer and this node mailer package will help us to send the emails and then we are using cookie parser that will help us to send the cookies in the API response
+
+
+"name":"aaradhyaa bhor",
+    "email":"kgpianaaradhybhor12024@gmail.com",
+    "password": "16741689"
